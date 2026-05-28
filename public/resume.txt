@@ -1,0 +1,5 @@
+Hem Oza
+Full Stack Developer
+
+Replace this placeholder with your exported resume PDF or DOCX.
+The portfolio download button points to this file so the link works out of the box.
